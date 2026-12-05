@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ryusan",
+  "version": "1.0.0",
+  "description": "Search the Ryusan marketplace (Indonesian game accounts, items, top ups, vouchers, electronics), read live escrow (rekber) fees and guides, and hand the user to the listing page. Read-only skill + remote MCP servers.",
+  "author": { "name": "Ryusan", "url": "https://ryusan.id" },
+  "homepage": "https://ryusan.id/developers",
+  "repository": "https://github.com/zenkriztao/ryusan-agent",
+  "license": "MIT",
+  "keywords": ["ryusan", "rekber", "escrow", "marketplace", "game-accounts", "indonesia", "mcp", "idr"]
+}

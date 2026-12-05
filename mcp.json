@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "ryusan": { "type": "http", "url": "https://ryusan.id/mcp" },
+    "ryusan-docs": { "type": "http", "url": "https://ryusan.id/mcp/docs" }
+  }
+}
